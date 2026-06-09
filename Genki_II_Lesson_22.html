@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Genki II - Lesson 22 (Education in Japan)</title>
+<style>
+:root {
+  --rose-fg: #b34155; --rose-bg: #f7d8de; --rose-light: #fce8eb;
+  --green-fg: #2f7d3e; --green-bg: #cce8d1; --green-light: #e8f4eb;
+  --blue-fg: #2a4f7c; --blue-bg: #d4dfee; --blue-light: #ecf1f8;
+  --orange-fg: #b35900; --orange-bg: #ffd9a8; --orange-light: #fff1de;
+  --purple-fg: #6b3fa0; --purple-bg: #e0d4ef; --purple-light: #f3edfa;
+  --ink: #1a1a1a; --ink-soft: #555;
+}
+* { box-sizing: border-box; }
+body { font-family: "Hiragino Sans","Yu Gothic","Noto Sans CJK JP","Helvetica Neue",Arial,sans-serif; color: var(--ink); margin: 0; background: #f4f4f6; line-height: 1.55; }
+.deck-head { background: var(--rose-fg); color: white; padding: 18px 28px; }
+.deck-head h1 { margin: 0; font-size: 1.6rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.deck { max-width: 1100px; margin: 0 auto; padding: 24px 16px 48px; }
+.slide { background: white; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.08); padding: 24px 28px; margin-bottom: 28px; position: relative; }
+.frametitle { font-size: 1.35rem; font-weight: 700; color: var(--rose-fg); border-bottom: 2px solid var(--rose-bg); padding-bottom: 10px; margin: 0 0 16px; white-space: nowrap; overflow-x: auto; overflow-y: hidden; }
+.alertblock, .exampleblock, .blockbox, .practiceblock, .kanjiblock { border-radius: 6px; margin: 14px 0; overflow: hidden; }
+.alertblock { background: var(--rose-light); border: 1px solid var(--rose-bg); }
+.alertblock > .block-title { background: var(--rose-fg); color: white; }
+.exampleblock { background: var(--green-light); border: 1px solid var(--green-bg); }
+.exampleblock > .block-title { background: var(--green-fg); color: white; }
+.blockbox { background: var(--blue-light); border: 1px solid var(--blue-bg); }
+.blockbox > .block-title { background: var(--blue-fg); color: white; }
+.practiceblock { background: var(--orange-light); border: 1px solid var(--orange-bg); }
+.practiceblock > .block-title { background: var(--orange-fg); color: white; }
+.kanjiblock { background: var(--purple-light); border: 1px solid var(--purple-bg); }
+.kanjiblock > .block-title { background: var(--purple-fg); color: white; }
+.block-title { padding: 6px 12px; font-weight: 600; font-size: 0.95rem; }
+.block-body { padding: 12px 16px; font-size: 0.93rem; }
+.block-body p { margin: 0.4em 0; }
+.block-body ul, .block-body ol { margin: 0.45em 0 0.45em 0; padding-left: 1.6em; }
+.block-body li { margin: 0.28em 0; }
+.item-label { display: inline-block; min-width: 1.5em; font-weight: 600; color: var(--ink-soft); margin-right: 0.4em; }
+ul.itm li::marker { color: var(--rose-fg); }
+ol.enum li::marker { font-weight: 600; color: var(--ink-soft); }
+.c-red { color: #d23047; font-weight: 600; }
+.c-blue { color: #2a59a8; font-weight: 600; }
+.c-brown { color: #8a5a2b; font-weight: 600; }
+.sc { font-variant: small-caps; font-size: 0.85em; letter-spacing: 0.05em; }
+s { text-decoration: line-through; text-decoration-color: #c33; text-decoration-thickness: 2px; }
+sub, sup { font-size: 0.7em; }
+.fmb { font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace; font-weight: 600; padding: 0 2px; }
+.framebox { display: inline-block; border: 1.5px solid var(--ink); border-radius: 3px; padding: 1px 6px; font-weight: 600; background: white; }
+ruby rt { font-size: 0.55em; color: var(--ink-soft); }
+.multicols { columns: 2; column-gap: 1.4em; }
+.multicols-2 { columns: 2; }
+.multicols-3 { columns: 3; }
+.multicols-4 { columns: 4; }
+ul.multicols-2, ol.multicols-2 { columns: 2; column-gap: 1.4em; }
+ul.multicols-3, ol.multicols-3 { columns: 3; column-gap: 1.2em; }
+ul.multicols-2 li, ol.multicols-2 li,
+ul.multicols-3 li, ol.multicols-3 li { break-inside: avoid-column; }
+.multicols ul, .multicols ol { break-inside: avoid-column; margin-top: 0; }
+.multicols li { break-inside: avoid-column; }
+.cols-wrap { display: flex; gap: 12px; flex-wrap: wrap; }
+.col { flex: 1 1 40%; }
+.minipage { display: inline-block; vertical-align: top; }
+.center { text-align: center; }
+.spts { font-size: 0.78em; }
+.fns  { font-size: 0.86em; }
+.small { font-size: 0.92em; }
+.large { font-size: 1.1em; }
+.Large { font-size: 1.25em; }
+table.tex-table { border-collapse: collapse; margin: 6px 0; font-size: 0.88em; }
+table.tex-table th, table.tex-table td { border: 1px solid #999; padding: 4px 8px; vertical-align: middle; text-align: center; }
+table.tex-table th { background: #f4f4f4; font-weight: 600; }
+.writing-line { height: 1px; background: #b88a4a; margin: 18px 0; }
+.practice-body { padding-top: 4px; padding-bottom: 4px; }
+.slide-counter { position: absolute; bottom: 8px; right: 14px; font-size: 0.78rem; color: var(--ink-soft); }
+.nav-bar { position: sticky; top: 0; background: rgba(255,255,255,0.96); border-bottom: 1px solid #ddd; padding: 8px 16px; z-index: 100; font-size: 0.85rem; }
+.nav-bar a { color: var(--rose-fg); margin-right: 14px; text-decoration: none; font-weight: 500; white-space: nowrap; }
+.nav-bar a:hover { text-decoration: underline; }
+
+.brace-group {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+  padding: 0.2em 1.0em;
+  margin: 0.1em 0;
+  vertical-align: middle;
+}
+.brace-group > * {
+  display: inline-block;
+}
+.brace-group::before,
+.brace-group::after {
+  content: "";
+  position: absolute;
+  top: 0.1em;
+  bottom: 0.1em;
+  width: 0.9em;
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+  pointer-events: none;
+}
+.brace-group::before {
+  left: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 9 0 C 6 0 5 2 5 8 V 45 C 5 48 4 50 0 50 C 4 50 5 52 5 55 V 92 C 5 98 6 100 9 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group::after {
+  right: 0;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 100' preserveAspectRatio='none'><path d='M 1 0 C 4 0 5 2 5 8 V 45 C 5 48 6 50 10 50 C 6 50 5 52 5 55 V 92 C 5 98 4 100 1 100' stroke='%231a1a1a' stroke-width='0.9' fill='none' /></svg>");
+}
+.brace-group table.tex-table { border: none; }
+.brace-group table.tex-table th,
+.brace-group table.tex-table td { border: none; padding: 0 8px; text-align: left; }
+
+.kanji-grid { display: flex; flex-wrap: wrap; gap: 12px; margin: 8px 0 4px; padding: 0; list-style: none; }
+.kanji-grid li { display: inline-flex; flex-direction: column; align-items: center; padding: 8px 10px 4px; background: white; border: 1px solid var(--purple-bg); border-radius: 6px; min-width: 52px; }
+.kanji-grid a.k { color: var(--purple-fg); text-decoration: none; font-size: 1.7rem; font-weight: 600; line-height: 1; padding: 2px 4px; border-radius: 3px; transition: background 0.15s; }
+.kanji-grid a.k:hover { background: var(--purple-bg); }
+.kanji-grid .gnum { font-size: 0.62rem; color: var(--ink-soft); margin-top: 4px; }
+.tex-image { max-width: 100%; height: auto; display: block; margin: 8px auto; }
+.bare-block { margin: 14px 0; }
+.bare-block > .block-body { padding: 4px 4px; }
+@media (max-width: 600px) {
+  .frametitle { font-size: 1.05rem; }
+  .deck-head h1 { font-size: 1.2rem; }
+  .deck { padding: 12px 8px 32px; }
+  .slide { padding: 16px 14px; }
+}
+
+.practice-list { margin: 6px 0 0 1.4em; padding: 0; }
+.practice-list li { margin: 8px 0; }
+.blank { display: inline-block; min-width: 240px; border-bottom: 1px solid #b88a4a; height: 1.2em; vertical-align: bottom; }
+</style>
+</head>
+<body>
+<header class="deck-head"><h1>Genki II - Lesson 22 (Education in Japan)</h1></header>
+<nav class="nav-bar"><a href="#s1">Slide 22.1</a><a href="#s2">Slide 22.2</a><a href="#s3">Slide 22.3</a><a href="#s4">Slide 22.4</a><a href="#s5">Slide 22.5</a><a href="#s6">Slide 22.6</a><a href="#s7">Slide 22.7</a></nav>
+<main class="deck">
+<section class='slide' id='s1'>
+<h2 class='frametitle'>22.1: Causative conjugational form and sentences</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='spts'>
+<ul class='itm multicols-2'>
+<li><span class='item-label'>る</span> たべ<s>る</s>させる</li>
+<li><span class='item-label'>う</span> ...<s>u</s> aseruる きく→きかせる<br> (Epenthetic /w/: かう→かわせる ka[w]aseru)</li>
+<li><span class='item-label'>Irr.</span> くる→こさせる<br>する→させる</li>
+</ul>
+
+
+<ol class='enum'>
+<li>Causative constructions add the causer and the causee (the embedded agent) is marked with 〜に and the object is intact.</li>
+<li>The causative forms are all る-verb: たべさせ-(る/ます) きかせ-(る/ます) こさせ-(る/ます) させ-(る/ます)  (just as passive forms).</li>
+<li>The Japanese <em>(s)ase</em> causatives can be a translated into all of English <em>make, let, allow, force,</em> causatives. <br></li>
+<li><em>(s)ase</em>てもらう/あげる/くれる benefactives are translated with with <em>allow/let</em>.</li>
+</ol>
+</span></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li><ruby>魔女<rt>まじょ</rt></ruby>は <ruby>白雪姫<rt>しらゆきひめ</rt></ruby>に <ruby>毒林檎<rt>どくりんご</rt></ruby>を<ruby>食<rt>た</rt></ruby>べさせた。</li>
+<li>おばあさんは、子供に おいしいケーキを食べさせた。</li>
+<li>おじさんは 私たちに <ruby>美味<rt>おい</rt></ruby>しい<ruby>林檎<rt>りんご</rt></ruby>を食べさせてくれた。</li>
+<li>私たちは おじさんに 美味しい林檎を食べさせてもらった。</li>
+</ol>
+
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note: </div><div class='block-body'><span class='spts'>
+<ol class='enum'>
+<li>Active intransitive なかせる/わらわせる/いく/すわる has the causee marked with 〜を: みんなを わらわせた; 母を なかせちゃった; 母は 私を 座らせた; 母は 私を 買い物に いかせた.</li>
+<li>Causative forms are a る-verb (just like passive forms)</li>
+</ol>
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Derive the causative form 〜(s)aseru for each verb:</div>
+<div class='block-body practice-body'>
+<ol class='practice-list'>
+  <li><span class='c-red'>る</span>-verb: <ruby>食<rt>た</rt></ruby>べる &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-red'>る</span>-verb: <ruby>見<rt>み</rt></ruby>る &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>飲<rt>の</rt></ruby>む &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>書<rt>か</rt></ruby>く &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: する &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: <ruby>来<rt>く</rt></ruby>る &nbsp;→ <span class='blank'></span></li>
+</ol>
+</div>
+</div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>1 / 7</div>
+</section>
+<section class='slide' id='s2'>
+<h2 class='frametitle'>22.2: :V<sub>STEM</sub>＋なさい: authoritative command (e.g., parent to a child)</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='fns'>
+
+
+<div class='cols-wrap'>
+
+
+
+<span class='brace-group'>
+<table class='tex-table'>
+<tr><th><ruby>食<rt>た</rt></ruby>べ<s>ます</s></th></tr>
+<tr><td><ruby>飲<rt>の</rt></ruby>み<s>ます</s></td></tr>
+<tr><td>し<s>ます</s></td></tr>
+<tr><td>き<s>ます</s></td></tr>
+</table>
+</span>
+＋なさい (affirmative) authoritative command (e.g., parent to a child)
+
+
+</div>
+
+
+</span></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li><ruby>遅<rt>おそく</rt></ruby>くなるときは、電話しなさい。</li>
+<li>答えを 日本語で 書きなさい (test instructions)</li>
+<li>はやく <ruby>寝<rt>ね</rt></ruby>なさい。</li>
+</ol>
+
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note: </div><div class='block-body'><span class='fns'>
+The negative version has to utilizes [V<sub>PLAIN</sub>]の(は/を)やめなさい: 
+走るのはやめなさい
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>2 / 7</div>
+</section>
+<section class='slide' id='s3'>
+<h2 class='frametitle'>22.3: <span class='small'>Conditional Form V.れば/V.eば/ADJ<sub>い</sub>.ければ/ADJ<sub>な</sub>.ならば</span></h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='fns'>
+ <ul class='itm multicols-3'>
+<li><span class='item-label'>る</span> たべ<s>る</s>れば</li>
+<li><span class='item-label'>う</span> ...<s>u</s> eば きく→きけば</li>
+<li><span class='item-label'>Irr.</span> くる→くれば<br>する→すれば</li>
+<li><span class='item-label'>い</span> ふる<s>い</s>ければ</li>
+<li><span class='item-label'>な/です</span> しずか/雪/ならば</li>
+<li><span class='item-label'>Neg</span> 〜な<s>い</s>ければ</li>
+</ul>
+
+ <ol class='enum'>
+<li>We learned hypothetical conjunction 〜ば よかった. It can be used to introduces a conditional subordinate clause.</li>
+<li>Conditional conjunction: [A ... ]-ば [B ...] = If-[A ...] (then) [B ...] and<br> the result [B ...] clause expresses a <span class='c-red'>good/okay outcome</span> (to come). Use [A ...X<sub>PAST.PLAIN</sub>た]ら for negative outcomes.</li>
+</ol>
+</span></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li>はしれば、まにあいます。</li>
+<li>?あるけば、まにあいません。→ (<span class='c-red'>better</span>) あるい<span class='c-blue'>たら</span>、まにあいません。</li>
+<li>これがあれば、大丈夫です。</li>
+<li>先生に聞けば、いいでしょう。</li>
+</ol>
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note: (r)eば has limited usages</div><div class='block-body'><span class='spts'>
+- Also, Use [A ...X<sub>PAST.PLAIN</sub>た]ら for request: 日本に来たら(*日本にくれば)、電話して下さい。<br>
+- Use [A ...X<sub>PAST.PLAIN</sub>た]ら for a past good/okay outcome 日本に行ったら、彼女ができました。
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Derive the conditional form (〜ば) for each item:</div>
+<div class='block-body practice-body'>
+<ol class='practice-list'>
+  <li><span class='c-red'>る</span>-verb: <ruby>食<rt>た</rt></ruby>べる &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>う</span>-verb: <ruby>飲<rt>の</rt></ruby>む &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-brown'>Irregular</span>: する / <ruby>来<rt>く</rt></ruby>る &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-red'>イ</span>-adj: <ruby>高<rt>たか</rt></ruby>い &nbsp;→ <span class='blank'></span></li>
+  <li><span class='c-blue'>ナ</span>-adj: <ruby>静<rt>しず</rt></ruby>か &nbsp;→ <span class='blank'></span></li>
+  <li><strong>Neg</strong>: 〜ない form → 〜<span class='c-red'>なければ</span> &nbsp;→ <span class='blank'></span></li>
+</ol>
+</div>
+</div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>3 / 7</div>
+</section>
+<section class='slide' id='s4'>
+<h2 class='frametitle'>22.4: [B]のに [A] = Contrary to (expectations that ) B, A  </h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='fns'>
+[B]のに [A] = `[Contrary to (expectations that) B], [A]' or `[A], despite the fact [B]'
+<ol class='enum'>
+<li>With surprised, unexpecting or even betrayed feels</li>
+<li>A and B have to be a fact. You cannot make a request or suggestion (cf. f)</li>
+</ol>
+
+</span></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li>ボブはいい学生<span class='c-red'>な</span>のに、ぜんぜん勉強しません。</li>
+<li>この<ruby>部屋<rt>へや</rt></ruby>は<ruby>静<rt>しず</rt></ruby>か<span class='c-red'>な</span>のに、おちつかない (feeling)。(おちつく/settle)</li>
+<li>私が作ってあげたのに、あの人は食べません。</li>
+<li>あれ、二時になったのに、誰もいないなぁ。</li>
+<li>いそがしいのに、手伝ってもらって、すみません。</li>
+<li><span class='c-red'>BAD</span> いそがしいのに、手伝ってください。</li>
+</ol>
+
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note: </div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li>Review [Pred]の: [Pred.<sub>PLAIN</sub>]の except なADJ/です<sub>Pres.Aff</sub><span class='c-red'>な</span>のに (cf. a&b)</li>
+</ol>
+
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>4 / 7</div>
+</section>
+<section class='slide' id='s5'>
+<h2 class='frametitle'>22.5: Nounのような/のように = like/as Noun</h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='fns'>
+[Noun のような Noun]/Noun のように = [like/as Noun] can be used to modify a noun or predicate (verbs, adjectives, adverbs)</span></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li>[お父さんのような]人に なりたいです。</li>
+<li>[お父さんのように]  なりたいです。</li>
+<li>火のように辛いラーメンを 食べました。</li>
+<li>あの人は マシンガンのように 話します。</li>
+<li>あの人は チーターのようにはやく 走ります。</li>
+</ol>
+
+</span></div></div>
+<div class='blockbox'><div class='block-title'>Note: </div><div class='block-body'><span class='fns'>Just like みたい- (な/に) but ような/のように is a little more formal and less colloquial:
+<ol class='enum'>
+<li>お父さんみたいな人に なりたいです。</li>
+<li>火みたいに辛いラーメンを 食べました。</li>
+<li>あの人は マシンガンみたいに 話します。</li>
+<li>あの人は チーターみたいにはやく 走ります。</li>
+</ol>
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>5 / 7</div>
+</section>
+<section class='slide' id='s6'>
+<h2 class='frametitle'>23.1: <span class='small'>Causative (Adversative) Passive 〜(さ/e)せ-られる</span></h2>
+<div class='alertblock'><div class='block-title'>Grammatical Construction:</div><div class='block-body'><span class='spts'>
+<ul class='itm multicols-2'>
+<li><span class='item-label'>る</span> たべ<s>る</s>させられる</li>
+<li><span class='item-label'>う</span> ...<s>u</s> asareる きく→きかせられる<br> (Epenthetic /w/: かう→かわせられる)</li>
+<li><span class='item-label'>Irr.</span> くる→こさせられる<br>する→させられる</li>
+</ul>
+<ol class='enum'>
+<li>Causative (Advs) Passive constructions add the causer and the causee (the embedded agent) who is <span class='c-red'>forced/made to do s.th.</span>. The causee is a <span class='c-red'>victim subject</span>, the causer is marked with 〜に and an object (if there is) is kept intact.</li>
+<li>It is actually the adversitive passive of a させ causative:<br> [<sub>PASS</sub>[<sub>CAUS</sub>〜<span class='c-red'>(a)さ(せ)</span>]<sub>ru</sub>-<span class='c-blue'>(ら)れた</span>]<sub>ru</sub> The passive forms are all <span class='c-red'>る-verb</span></li>
+<li>While the Japanese <em>(s)ase</em> causatives can be a translated with all of English <em>make, let, allow, force,</em> The <em>(s)ase</em>て+もらう/あげる/くれる benefactives are translated with with <em>allow/let</em>. The Caus-Pass are translated as the <span class='c-red'><em>forced/made</em></span> causative.</li>
+<li>With う-verbs,  -aせられる can be reduced to -aされる: きか<span class='c-blue'>せら</span>れる きか<span class='c-blue'>さ</span>れる</li>
+</ol>
+</span></div></div>
+<div class='exampleblock'><div class='block-title'>Example</div><div class='block-body'><span class='fns'>
+<ol class='enum'>
+<li><ruby>魔女<rt>まじょ</rt></ruby>は <ruby>白雪姫<rt>しらゆきひめ</rt></ruby> に <ruby>毒林檎<rt>どくりんご</rt></ruby>を食べ<span class='c-red'>させ</span>た。Caus.
+(<ruby>しら-ゆき-ひめ)<rt>white-snow-princes</rt></ruby></li>
+<li><ruby>白雪姫<rt>しらゆきひめ</rt></ruby>は 魔女に <ruby>毒林檎<rt>どくりんご</rt></ruby>を食べ<span class='c-red'>させ</span><span class='c-blue'>られ</span>た。Advs. Pass. of Caus.</li>
+<li>(私は) たけしさんに アリゾナに 電話させられた。</li>
+<li>父は 私に ポケモンカードを <ruby>買<rt>か</rt></ruby>わせ(た/てくれた)。</li>
+<li>おばあちゃんは <ruby>孫<rt>まご</rt></ruby>に たかいゲームを 買わされた。(まご/grandchild)</li>
+</ol>
+</span></div></div>
+<div class='practiceblock'>
+<div class='block-title'>Your own sentence: Compose your own sentence based on the example sentences.</div>
+<div class='block-body practice-body'>
+<div class='writing-line'></div>
+<div class='writing-line'></div>
+</div>
+</div>
+<div class='slide-counter'>6 / 7</div>
+</section>
+<section class='slide' id='s7'>
+<h2 class='frametitle'>22.7: Kanji / 漢字 (新しい漢字)</h2>
+<div class='kanjiblock'>
+<div class='block-title'>Click each kanji for details on Kanshudo</div>
+<div class='block-body'>
+<ul class='kanji-grid'>
+<li><a class="k" href="https://www.kanshudo.com/kanji/記" target="_blank" rel="noopener">記</a><span class="gnum">287</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/銀" target="_blank" rel="noopener">銀</a><span class="gnum">288</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/回" target="_blank" rel="noopener">回</a><span class="gnum">289</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/夕" target="_blank" rel="noopener">夕</a><span class="gnum">290</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/黒" target="_blank" rel="noopener">黒</a><span class="gnum">291</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/用" target="_blank" rel="noopener">用</a><span class="gnum">292</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/末" target="_blank" rel="noopener">末</a><span class="gnum">293</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/待" target="_blank" rel="noopener">待</a><span class="gnum">294</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/残" target="_blank" rel="noopener">残</a><span class="gnum">295</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/駅" target="_blank" rel="noopener">駅</a><span class="gnum">296</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/番" target="_blank" rel="noopener">番</a><span class="gnum">297</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/説" target="_blank" rel="noopener">説</a><span class="gnum">298</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/案" target="_blank" rel="noopener">案</a><span class="gnum">299</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/内" target="_blank" rel="noopener">内</a><span class="gnum">300</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/忘" target="_blank" rel="noopener">忘</a><span class="gnum">301</span></li>
+<li><a class="k" href="https://www.kanshudo.com/kanji/守" target="_blank" rel="noopener">守</a><span class="gnum">302</span></li>
+</ul>
+</div>
+</div>
+<div class='slide-counter'>7 / 7</div>
+</section>
+</main>
+</body>
+</html>
